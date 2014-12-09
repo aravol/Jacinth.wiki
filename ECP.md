@@ -1,0 +1,3 @@
+[ECS](http://en.wikipedia.org/wiki/Entity_component_system) refers to an "Entity-Component-System" - a standard widely documented and heavily implemented in commercial projects.
+
+Within Jacinth, the term used is instead "ECP" for "Entity-Component-Processor" - this change in terminology helps distinguish the layer of code handling groups of Components from the namespace and general idea of a "System" as a whole.
