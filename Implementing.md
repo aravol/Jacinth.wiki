@@ -4,8 +4,6 @@ When Implementing Jacinth, there are a number of things needed before a solution
 
 - Define Components
 	- Create a class that inherits from `Jacinth.Components.Component`.
-	- Mark Components as `[KeyingComponent(typeof(C))]` where `C` is the type the attribute is being applied to.
-		- Leaving certain Components unmarked as KeyingComponents is valid, but much more advanced. It is not recommended to do this at first.
 - Define Processors
 	- Create a class which inherits from `Jacinth.Processors.Processor` or one of the redefined types.
 		- While possible to define custom `SubEntity` types, it is recommended to use the `SingleProcessor<...>` and `AggregateProcessor<...>` types first, as these are designed to reduce the verbosity of defining a `Processor`.
